@@ -1,0 +1,12 @@
+/* Custom CSS for colors, spacing, and hover effects */
+body { background-color: #f8f9fa; }
+.navbar-brand { font-weight: 600; letter-spacing: .3px; }
+.card-hover:hover { transform: translateY(-3px); box-shadow: 0 0.5rem 1rem rgba(0,0,0,.15); }
+.btn-primary:hover { opacity: .9; }
+
+/* Updated footer color for better visibility */
+.footer { background-color: #1f2937 !important; }
+.footer a { color: #e5e7eb; }
+
+.table-hover tbody tr:hover { background-color: #f1f5f9; }
+.form-control:focus { box-shadow: 0 0 0 .2rem rgba(13,110,253,.25); }
